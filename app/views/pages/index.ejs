@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista 1 Exercício 3</title>
+</head>
+<body>
+ 
+    <form action="/calcular-reajuste" method="post">
+    <label for="salario">Digite o salário atual:</label>
+    <button type="submit">Calcular Reajuste</button>
+</form>
+ 
+<% if (typeof resultado !== 'undefined' && resultado !== null) { %>
+    <h3>Resultados do Reajuste:</h3>
+    <p>a. Salário antes do reajuste: R$ <%= resultado.salarioAnterior %></p>
+    <p>b. Percentual de aumento aplicado: <%= resultado.percentual %>%</p>
+    <p>c. Valor do aumento: R$ <%= resultado.valorAumento %></p>
+    <p>d. Novo salário pós-aumento: R$ <%= resultado.novoSalario %></p>
+<% } %>
